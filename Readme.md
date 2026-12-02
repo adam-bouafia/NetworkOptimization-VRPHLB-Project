@@ -1,5 +1,7 @@
 # Vehicle Routing Problem with Heterogeneous Locker Boxes (VRPHLB)
 
+**Read online:** [adam-bouafia.github.io/NetworkOptimization-VRPHLB-Project](https://adam-bouafia.github.io/NetworkOptimization-VRPHLB-Project/)
+
 This repository contains the project for the course **Data Analytics and Data Driven Decision** at Università degli Studi dell'Aquila (Univaq). The project involves the implementation of the Vehicle Routing Problem with Heterogeneous Locker Boxes (VRPHLB) using Mixed-Integer Linear Programming (MILP).
 
 ## Table of Contents
